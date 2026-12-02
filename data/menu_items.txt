@@ -1,0 +1,4 @@
+Chicken Adobo,200.0
+Iced Tea,45.0
+Halo - halo,80.0
+Sinigang,250.0
