@@ -1,0 +1,18 @@
+Chicken Adobo,200.0,Main Course,Chicken braised in soy sauce and vinegar,2026-12-06
+Pork Sisig,220.0,Main Course,Sizzling chopped pork with onions and chili,2026-12-06
+Beef Tapa,190.0,Main Course,Garlic-marinated beef served with egg and rice,2026-12-06
+Lechon Kawali,250.0,Main Course,Crispy deep-fried pork belly,2026-12-06
+Pancit Canton,150.0,Main Course,Stir-fried noodles with vegetables and meat,2026-12-06
+Sinigang,300.0,Soup,Sour tamarind soup with pork and vegetables,2026-12-06
+Tinola,280.0,Soup,Ginger chicken soup with papaya and chili leaves,2026-12-06
+Lumpiang Shanghai,80.0,Appetizer,Crispy pork spring rolls with sweet chili dip,2026-12-06
+Kinilaw,160.0,Appetizer,Fresh fish cured in vinegar and calamansi,2026-12-06
+Plain Rice,25.0,Side Dish,,2026-12-06
+Garlic Rice,40.0,Side Dish,Rice fried with toasted garlic,2026-12-06
+Halo-Halo,90.0,Dessert,Shaved ice with sweet beans and leche flan,2026-12-06
+Leche Flan,70.0,Dessert,"Creamy, caramel-topped custard",2026-12-06
+Iced Tea,45.0,Drink,,2026-12-06
+Calamansi Juice,55.0,Drink,Fresh calamansi with honey,2026-12-06
+Softdrinks,40.0,Drink,Coke or Sprite in a can,2026-12-06
+Bottled Water,25.0,Drink,,2026-12-06
+Lumpia,100.0,Main Course,Lumpian Sariwa,2026-12-16
